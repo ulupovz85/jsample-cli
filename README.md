@@ -19,6 +19,11 @@ python -m pip install --editable .
 jsample data.jsonl --n 500 --seed 42
 ```
 
+## Determinism
+
+The same file, `--n` and `--seed` always produce the same sample, so a split
+can be recreated on another machine without shipping the sampled file.
+
 ## Flags
 
 | Flag | Default | Meaning |
